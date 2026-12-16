@@ -10,6 +10,8 @@ subtree_prompted: false
 
 ## Project Notes
 
+Programme context: read https://github.com/blackmath88/grimoire-effect-foldkit-alchemy/blob/main/AGENT-BRIEF.md first.
+
 This repository is an experimental **Effect + Foldkit + optional Alchemy** starter, not a production deployment or a mandate to use every library in the catalog.
 
 - First inspect the task and existing code; prefer the smallest working slice. Preserve the generated Foldkit model/message/update/view conventions.
